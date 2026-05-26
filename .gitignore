@@ -1,0 +1,60 @@
+# ============================================================
+# CNN-XGBoost Multispectral Satellite Classifier  –  .gitignore
+# ============================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ---------- Virtual Environment ----------
+tfenv/
+venv/
+.env/
+env/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Large Data Files ----------
+# Raw satellite bands (hundreds of MB)
+data/raw/
+
+# Stacked image (253+ MB)
+data/processed/stacked_image.tif
+data/processed/stacked_image.tif.aux.xml
+
+# Generated patches (can be re-created)
+data/processed/patches/
+
+# Preview images
+data/processed/*.png
+
+# Extracted feature vectors
+data/features/*.npy
+
+# ---------- Trained Models ----------
+models/saved_weights.h5
+models/*.pkl
+models/*.h5
+
+# ---------- Generated Outputs ----------
+outputs/
+plot_loss/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
